@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHOTU ENTERPRISES SOLAR DIVISION — Service Appointment & Live Tracking</title>
+
+  <!-- Google Font: Inter & Noto Sans Devanagari for crisp Hindi + English legibility -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Inline SVG Favicon matching CHOTU ENTERPRISES SOLAR DIVISION Logo -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%23ffffff'/%3E%3Ccircle cx='52' cy='46' r='22' fill='%23f59e0b'/%3E%3Cpolygon points='38,52 94,48 82,82 24,86' fill='%230c4a6e'/%3E%3Cpath d='M18,90 Q58,112 98,74 Q64,100 18,90 Z' fill='%2315803d'/%3E%3C/svg%3E" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+          },
+          colors: {
+            solarNavy: '#0c4a6e',
+            solarBlue: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+            },
+            solarAmber: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-[#f8fafc] text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- ===================================================================== -->
+  <!-- CLASSIC SOLAR-BLUE & WARM-AMBER HEADER WITH OFFICIAL BRAND LOGO       -->
+  <!-- ===================================================================== -->
+  <header class="bg-gradient-to-r from-[#0c4a6e] via-[#075985] to-[#0369a1] text-white border-b-4 border-[#f59e0b] shadow-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+      <!-- Left: Crisp White Badge with Official CHOTU ENTERPRISES SOLAR DIVISION Logo -->
+      <div class="flex items-center gap-3.5">
+        <div class="bg-white rounded-2xl px-3.5 py-2 shadow-sm border border-[#bae6fd] shrink-0 flex items-center justify-center">
+          <!-- Exact Inline SVG Recreation of CHOTU ENTERPRISES SOLAR DIVISION Logo -->
+          <svg class="w-40 sm:w-48 h-auto" viewBox="0 0 340 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CHOTU ENTERPRISES SOLAR DIVISION Logo">
+            <!-- Golden Sun & 12 Crisp Rays -->
+            <g fill="#FBBF24">
+              <circle cx="145" cy="54" r="24" />
+              <polygon points="145,10 141,26 149,26" />
+              <polygon points="168,14 159,28 166,31" />
+              <polygon points="186,27 172,37 177,42" />
+              <polygon points="196,46 179,48 181,55" />
+              <polygon points="122,14 124,31 131,28" />
+              <polygon points="103,27 113,42 118,37" />
+              <polygon points="93,47 109,55 111,48" />
+              <polygon points="94,68 111,66 109,59" />
+              <polygon points="105,86 119,75 114,70" />
+            </g>
+            <!-- 3x3 Royal Blue Solar Panel Grid -->
+            <g fill="#0A3D91">
+              <!-- Row 1 -->
+              <polygon points="131,45 159,43 154,55 125,57" />
+              <polygon points="163,43 191,41 186,53 158,55" />
+              <polygon points="195,41 223,39 218,51 190,53" />
+              <!-- Row 2 -->
+              <polygon points="123,60 152,58 147,70 117,72" />
+              <polygon points="156,58 185,56 180,68 151,70" />
+              <polygon points="189,56 217,54 212,66 184,68" />
+              <!-- Row 3 -->
+              <polygon points="115,75 145,73 140,86 109,88" />
+              <polygon points="149,73 178,71 173,84 144,86" />
+              <polygon points="182,71 211,69 206,82 177,84" />
+            </g>
+            <!-- Green Curved Swoosh Arc -->
+            <path d="M104 92 C145 118, 202 106, 232 64 C210 112, 148 128, 104 92 Z" fill="#15803D" />
+            <!-- Brand Title -->
+            <text x="170" y="136" text-anchor="middle" fill="#0A3D91" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="23" letter-spacing="0.5">CHOTU ENTERPRISES</text>
+            <text x="170" y="157" text-anchor="middle" fill="#15803D" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="1.8">SOLAR DIVISION</text>
+          </svg>
+        </div>
+
+        <div class="min-w-0">
+          <span class="inline-flex items-center gap-1.5 bg-[#fef3c7] text-[#0c4a6e] text-[11px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            ☀️ Authorized Solar &amp; Battery Care
+          </span>
+          <h1 class="text-base sm:text-xl font-extrabold text-white mt-1 leading-snug">
+            सर्विस अपॉइंटमेंट एवं लाइव कंप्लेंट पोर्टल
+          </h1>
+          <p class="text-xs text-[#e0f2fe] mt-0.5">
+            सोलर पैनल • ऑन-ग्रिड / हाइब्रिड इन्वर्टर • ट्यूबलर बैटरी सर्विस
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: Direct Helpline Call, WhatsApp & Email Pills -->
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <a href="tel:02269645867" class="bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold px-3 py-2 rounded-xl flex items-center gap-1.5 transition">
+          <span>📞</span>
+          <span>02269645867</span>
+        </a>
+        <a href="https://wa.me/912269645867" target="_blank" rel="noopener" class="bg-[#f59e0b] hover:bg-[#d97706] text-[#0c4a6e] font-extrabold px-3 py-2 rounded-xl flex items-center gap-1.5 shadow-xs transition">
+          <span>💬</span>
+          <span>WhatsApp Helpline</span>
+        </a>
+        <a href="mailto:Chotubatteryhouse9@gmail.com" class="bg-white text-[#0c4a6e] hover:bg-[#e0f2fe] font-bold px-3 py-2 rounded-xl flex items-center gap-1.5 shadow-xs transition">
+          <span>✉️</span>
+          <span class="truncate max-w-[190px] sm:max-w-none">Chotubatteryhouse9@gmail.com</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Top Navigation Bar: Only 3 Login Portals (Customer, Technician, Owner) -->
+    <div class="bg-[#08334e] border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="navCustomerBtn" class="nav-tab-btn bg-[#f59e0b] text-[#0c4a6e] font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl shadow-xs transition cursor-pointer">
+            👤 Customer Portal
+          </button>
+          <button type="button" id="navTechnicianBtn" class="nav-tab-btn bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl transition cursor-pointer">
+            🔧 Technician Login
+          </button>
+          <button type="button" id="navOwnerBtn" class="nav-tab-btn bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl transition cursor-pointer">
+            🛡️ Owner Login
+          </button>
+        </div>
+
+        <div class="text-[11px] text-[#bae6fd] font-medium hidden sm:flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
+          <span>Happy &amp; Unhappy Code Verified Live Tracking</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast Notification Banner (Replaces alert/confirm) -->
+  <div id="toastBanner" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-[#0c4a6e] text-white border-l-4 border-[#f59e0b] px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-semibold">
+    <p id="toastMessage"></p>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT CONTAINER (LIGHT SLATE #f8fafc + CLEAN WHITE CARDS)       -->
+  <!-- ===================================================================== -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+
+    <!-- =================================================================== -->
+    <!-- SECTION 1: CUSTOMER PORTAL (REGISTER FIRST -> LOGIN -> DASHBOARD)   -->
+    <!-- =================================================================== -->
+    <section id="customerSection" class="space-y-6">
+
+      <!-- 1A. Customer Auth Card (Visible when Customer is NOT logged in) -->
+      <div id="customerAuthWrapper" class="max-w-xl mx-auto bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <!-- Card Top Accent Strip -->
+        <div class="bg-[#e0f2fe] border-b border-[#bae6fd] px-6 py-4 flex items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0284c7]">Customer Service Access</span>
+            <h2 class="text-lg sm:text-xl font-extrabold text-[#0c4a6e]">कस्टमर रजिस्ट्रेशन एवं लॉगिन</h2>
+          </div>
+          <span class="bg-[#fef3c7] text-[#b45309] border border-[#fde68a] text-xs font-extrabold px-3 py-1 rounded-full">
+            24×7 Support
+          </span>
+        </div>
+
+        <!-- Register vs Login Switch Tabs -->
+        <div class="p-6 space-y-5">
+          <div class="grid grid-cols-2 gap-2 bg-slate-100 p-1.5 rounded-2xl border border-slate-200">
+            <button type="button" id="tabCustomerRegisterBtn" class="bg-[#0c4a6e] text-white font-extrabold text-xs sm:text-sm py-2.5 px-3 rounded-xl shadow-xs transition cursor-pointer">
+              ✨ Register (नया अकाउंट)
+            </button>
+            <button type="button" id="tabCustomerLoginBtn" class="text-slate-700 hover:text-[#0c4a6e] font-bold text-xs sm:text-sm py-2.5 px-3 rounded-xl transition cursor-pointer">
+              🔐 Login (पहले से रजिस्टर्ड)
+            </button>
+          </div>
+
+          <div class="bg-[#fffbeb] border border-[#fde68a] rounded-2xl px-4 py-3 text-xs text-[#92400e] leading-relaxed">
+            <strong>ध्यान दें:</strong> पहली बार सेवा लेने के लिए पहले <strong>Register</strong> करके अपना मोबाइल नंबर व पासवर्ड बनाएं। रजिस्ट्रेशन के बाद ही आप लॉगिन करके सर्विस अपॉइंटमेंट बुक कर पाएंगे।
+          </div>
+
+          <!-- REGISTER FORM (FIRST TIME CUSTOMER) -->
+          <form id="customerRegisterForm" class="space-y-4">
+            <div>
+              <label for="regCustName" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                पूरा नाम (Full Name) <span class="text-red-500">*</span>
+              </label>
+              <input type="text" id="regCustName" required placeholder="अपना पूरा नाम लिखें" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+            </div>
+
+            <div>
+              <label for="regCustMobile" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                मोबाइल नंबर — यही आपकी Login ID होगी <span class="text-red-500">*</span>
+              </label>
+              <input type="tel" id="regCustMobile" required maxlength="10" pattern="[0-9]{10}" placeholder="10 अंकों का मोबाइल नंबर" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+            </div>
+
+            <div>
+              <label for="regCustAddress" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                पूरा पता / शहर (Address &amp; City) <span class="text-red-500">*</span>
+              </label>
+              <input type="text" id="regCustAddress" required placeholder="मकान नंबर, मोहल्ला / गाँव, शहर" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+            </div>
+
+            <div>
+              <label for="regCustPassword" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                पासवर्ड बनाएं (Create Password) <span class="text-red-500">*</span>
+              </label>
+              <input type="password" id="regCustPassword" required minlength="4" placeholder="कम से कम 4 अक्षर या अंक का पासवर्ड" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+            </div>
+
+            <button type="submit" class="w-full bg-gradient-to-r from-[#0c4a6e] to-[#0284c7] hover:from-[#075985] hover:to-[#0369a1] text-white font-extrabold text-sm py-3 px-5 rounded-xl shadow-sm transition cursor-pointer">
+              अकाउंट रजिस्टर करें (Register Account) →
+            </button>
+          </form>
+
+          <!-- LOGIN FORM (EXISTING REGISTERED CUSTOMER ONLY) -->
+          <form id="customerLoginForm" class="hidden space-y-4">
+            <div>
+              <label for="loginCustMobile" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                रजिस्टर्ड मोबाइल नंबर (Registered Mobile ID) <span class="text-red-500">*</span>
+              </label>
+              <input type="tel" id="loginCustMobile" required maxlength="10" pattern="[0-9]{10}" placeholder="10 अंकों का रजिस्टर्ड मोबाइल नंबर" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+            </div>
+
+            <div>
+              <label for="loginCustPassword" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                पासवर्ड (Password) <span class="text-red-500">*</span>
+              </label>
+              <input type="password" id="loginCustPassword" required placeholder="अपना पासवर्ड दर्ज करें" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+            </div>
+
+            <button type="submit" class="w-full bg-[#f59e0b] hover:bg-[#d97706] text-[#0c4a6e] font-extrabold text-sm py-3 px-5 rounded-xl shadow-sm transition cursor-pointer">
+              लॉगिन करें (Login to Customer Dashboard) →
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- 1B. Logged-In Customer Dashboard (Book New Service + Live Complaints & Codes) -->
+      <div id="customerDashboardWrapper" class="hidden space-y-6">
+
+        <!-- Customer Welcome Bar -->
+        <div class="bg-white border border-slate-200 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-[#e0f2fe] border border-[#bae6fd] text-[#0c4a6e] font-extrabold text-lg flex items-center justify-center shrink-0">
+              👤
+            </div>
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0284c7]">Verified Customer Account</span>
+              <h2 class="text-lg sm:text-xl font-extrabold text-[#0c4a6e]">
+                स्वागत है, <span id="dashCustNameLabel">Customer</span>
+              </h2>
+              <p class="text-xs text-slate-600">
+                मोबाइल ID: <strong id="dashCustMobileLabel" class="text-slate-800"></strong> • पता: <span id="dashCustAddrLabel"></span>
+              </p>
+            </div>
+          </div>
+
+          <button type="button" id="customerLogoutBtn" class="bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 border border-slate-300 hover:border-red-200 font-bold text-xs px-4 py-2.5 rounded-xl self-start sm:self-center transition cursor-pointer">
+            Logout 🚪
+          </button>
+        </div>
+
+        <!-- Two-Column Responsive Layout: Left = Book Appointment Form, Right = Live Complaints & Codes -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+          <!-- LEFT COLUMN (7 cols): SERVICE APPOINTMENT BOOKING FORM -->
+          <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+            <div class="bg-[#e0f2fe] border-b border-[#bae6fd] px-6 py-4">
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0284c7]">New Service Request</span>
+              <h3 class="text-lg font-extrabold text-[#0c4a6e]">नई सर्विस अपॉइंटमेंट / कंप्लेंट बुक करें</h3>
+              <p class="text-xs text-slate-600 mt-0.5">बुकिंग करते ही आपका <strong>Happy Code</strong> और <strong>Unhappy Code</strong> जनरेट हो जाएगा।</p>
+            </div>
+
+            <form id="serviceBookingForm" class="p-6 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="custNameInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                    कस्टमर का नाम <span class="text-red-500">*</span>
+                  </label>
+                  <input type="text" id="custNameInput" required class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+                </div>
+
+                <div>
+                  <label for="custMobileInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                    मोबाइल नंबर <span class="text-red-500">*</span>
+                  </label>
+                  <input type="tel" id="custMobileInput" required maxlength="10" pattern="[0-9]{10}" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+                </div>
+              </div>
+
+              <!-- Address + GPS Button -->
+              <div>
+                <div class="flex items-center justify-between mb-1">
+                  <label for="custAddressInput" class="block text-xs sm:text-sm font-bold text-slate-700">
+                    सर्विस लोकेशन / पूरा पता <span class="text-red-500">*</span>
+                  </label>
+                  <button type="button" id="detectGpsBtn" class="text-[11px] font-extrabold text-[#0284c7] hover:text-[#0c4a6e] bg-[#f0f9ff] border border-[#bae6fd] px-2.5 py-1 rounded-lg cursor-pointer">
+                    📍 Live GPS Location जोड़ें
+                  </button>
+                </div>
+                <textarea id="custAddressInput" rows="2" required placeholder="मकान नंबर, गली/मोहल्ला, लैंडमार्क, शहर, पिनकोड" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none"></textarea>
+              </div>
+
+              <!-- Service Category Selector -->
+              <div>
+                <label for="serviceTypeInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                  सर्विस का प्रकार चुनें (Service Category) <span class="text-red-500">*</span>
+                </label>
+                <select id="serviceTypeInput" required class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none">
+                  <option value="Solar Panel Cleaning & Maintenance">☀️ Solar Panel Cleaning &amp; Maintenance (सोलर पैनल सर्विस)</option>
+                  <option value="Solar On-Grid / Hybrid System Fault">☀️ Solar On-Grid / Hybrid System Fault (सोलर सिस्टम खराबी)</option>
+                  <option value="Net Metering / Solar Inverter Issue">☀️ Net Metering / Solar Inverter Issue (नेट मीटरिंग / सोलर इन्वर्टर)</option>
+                  <option value="Solar / Tubular Battery Service">🔋 Solar / Tubular Battery Service (बैटरी बैकअप / रिप्लेसमेंट)</option>
+                  <option value="Home Inverter Repair">⚡ Home Inverter Repair (होम इन्वर्टर रिपेयर)</option>
+                  <option value="New Installation / Other">🛠️ New Installation / Other (नया इंस्टॉलेशन / अन्य)</option>
+                </select>
+              </div>
+
+              <!-- CONDITIONAL FIELD A: SOLAR SERVICE -> METER ACCOUNT NUMBER ONLY -->
+              <div id="solarMeterFieldWrapper" class="bg-[#f0f9ff] border border-[#bae6fd] rounded-2xl p-4 space-y-1.5">
+                <label for="meterAccountInput" class="block text-xs sm:text-sm font-extrabold text-[#0c4a6e]">
+                  मीटर खाता संख्या (Meter Account Number) <span class="text-red-500">*</span>
+                </label>
+                <input type="text" id="meterAccountInput" placeholder="बिजली बिल / नेट मीटर की खाता संख्या दर्ज करें" class="w-full rounded-xl border border-[#7dd3fc] bg-white px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+                <p class="text-[11px] text-[#0369a1]">
+                  * सोलर कंप्लेंट के लिए केवल मीटर खाता संख्या भरना अनिवार्य है।
+                </p>
+              </div>
+
+              <!-- CONDITIONAL FIELD B: BATTERY / INVERTER / OTHER -> INVOICE NUMBER OR UPLOAD -->
+              <div id="nonSolarInvoiceWrapper" class="hidden bg-[#fffbeb] border border-[#fde68a] rounded-2xl p-4 space-y-3">
+                <div>
+                  <p class="text-xs sm:text-sm font-extrabold text-[#92400e]">
+                    बिल / इनवॉइस विवरण (Invoice Number या Invoice Upload) <span class="text-red-500">*</span>
+                  </p>
+                  <p class="text-[11px] text-[#b45309] mt-0.5">
+                    बैटरी, इन्वर्टर या अन्य सर्विस के लिए <strong>इनवॉइस नंबर</strong> लिखें या <strong>इनवॉइस फोटो/PDF</strong> अपलोड करें (दोनों में से कम से कम एक अनिवार्य)।
+                  </p>
+                </div>
+
+                <div>
+                  <label for="invoiceNumberInput" class="block text-xs font-bold text-slate-700 mb-1">
+                    1. इनवॉइस नंबर (Invoice Number)
+                  </label>
+                  <input type="text" id="invoiceNumberInput" placeholder="बिल / इनवॉइस नंबर दर्ज करें" class="w-full rounded-xl border border-[#fcd34d] bg-white px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+                </div>
+
+                <div class="text-center text-[11px] font-extrabold text-[#b45309]">— या (OR) —</div>
+
+                <div>
+                  <label for="invoiceFileInput" class="block text-xs font-bold text-slate-700 mb-1">
+                    2. इनवॉइस अपलोड करें (Upload Invoice Photo / PDF)
+                  </label>
+                  <input type="file" id="invoiceFileInput" accept="image/*,.pdf" class="w-full text-xs text-slate-700 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-extrabold file:bg-[#0c4a6e] file:text-white hover:file:bg-[#075985] bg-white border border-[#fcd34d] rounded-xl p-1.5 cursor-pointer" />
+
+                  <!-- Live Preview Box -->
+                  <div id="invoicePreviewContainer" class="hidden mt-3 bg-white border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3 min-w-0">
+                      <img id="invoiceImagePreview" src="" alt="Invoice Preview" class="hidden w-12 h-12 object-cover rounded-lg border border-slate-200 shrink-0" />
+                      <div id="invoicePdfBadge" class="hidden w-12 h-12 rounded-lg bg-red-50 border border-red-200 text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0">
+                        PDF
+                      </div>
+                      <div class="min-w-0">
+                        <p id="invoiceFileNameLabel" class="text-xs font-bold text-[#0c4a6e] truncate"></p>
+                        <p id="invoiceFileMetaLabel" class="text-[11px] text-emerald-700 font-semibold">Invoice Attached ✓</p>
+                      </div>
+                    </div>
+                    <button type="button" id="removeInvoiceFileBtn" class="bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 font-bold text-xs px-2.5 py-1.5 rounded-lg shrink-0 cursor-pointer">
+                      Remove ✕
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Date & Time Slot -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="serviceDateInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                    पसंदीदा तारीख (Date) <span class="text-red-500">*</span>
+                  </label>
+                  <input type="date" id="serviceDateInput" required class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+                </div>
+
+                <div>
+                  <label for="serviceTimeInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                    समय स्लॉट (Time Slot) <span class="text-red-500">*</span>
+                  </label>
+                  <select id="serviceTimeInput" required class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none">
+                    <option value="09:00 AM - 11:00 AM">09:00 AM - 11:00 AM</option>
+                    <option value="11:00 AM - 01:00 PM">11:00 AM - 01:00 PM</option>
+                    <option value="02:00 PM - 04:00 PM">02:00 PM - 04:00 PM</option>
+                    <option value="04:00 PM - 06:00 PM">04:00 PM - 06:00 PM</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Problem Notes -->
+              <div>
+                <label for="issueNotesInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+                  समस्या का विवरण (Problem Description)
+                </label>
+                <textarea id="issueNotesInput" rows="2" placeholder="जैसे: इनवर्टर लाल बत्ती दिखा रहा है / बैटरी बैकअप कम है / पैनल सर्विस..." class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-gradient-to-r from-[#f59e0b] to-[#d97706] hover:from-[#d97706] hover:to-[#b45309] text-[#0c4a6e] font-extrabold text-sm sm:text-base py-3.5 px-6 rounded-2xl shadow-sm transition cursor-pointer">
+                सर्विस बुक करें एवं Happy/Unhappy कोड प्राप्त करें ✓
+              </button>
+            </form>
+
+            <!-- BOOKING CONFIRMATION RECEIPT CARD (WITH DUAL CODES & WHATSAPP/SMS/EMAIL) -->
+            <div id="bookingConfirmationCard" class="hidden mx-6 mb-6 bg-[#f0f9ff] border-2 border-[#0284c7] rounded-3xl p-5 space-y-4">
+              <div class="flex items-center justify-between gap-2 border-b border-[#bae6fd] pb-3">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">✓ Booking Confirmed</span>
+                  <h4 class="text-base font-extrabold text-[#0c4a6e]">
+                    Complaint ID: <span id="confComplaintId" class="font-mono text-[#0284c7]"></span>
+                  </h4>
+                </div>
+                <button type="button" id="copyBookingSlipBtn" class="bg-white hover:bg-slate-50 text-[#0c4a6e] border border-[#bae6fd] font-bold text-xs px-3 py-1.5 rounded-xl cursor-pointer">
+                  📋 Copy Slip
+                </button>
+              </div>
+
+              <!-- Dual Secret Codes Display -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="bg-emerald-50 border border-emerald-300 rounded-2xl p-3.5 text-center">
+                  <p class="text-[11px] font-extrabold uppercase text-emerald-800">😊 Happy Code (काम पूरा होने पर)</p>
+                  <p id="confHappyCode" class="text-2xl font-mono font-extrabold text-emerald-900 tracking-widest mt-1">----</p>
+                  <p class="text-[10px] text-emerald-700 mt-1">समस्या हल होने पर ही टेक्निशियन को बताएं</p>
+                </div>
+
+                <div class="bg-rose-50 border border-rose-300 rounded-2xl p-3.5 text-center">
+                  <p class="text-[11px] font-extrabold uppercase text-rose-800">😟 Unhappy Code (काम न हो पाने पर)</p>
+                  <p id="confUnhappyCode" class="text-2xl font-mono font-extrabold text-rose-900 tracking-widest mt-1">----</p>
+                  <p class="text-[10px] text-rose-700 mt-1">काम अधूरा रहने पर बताएं ताकि दूसरा टेक्निशियन आए</p>
+                </div>
+              </div>
+
+              <pre id="confSummaryText" class="bg-white border border-[#bae6fd] rounded-2xl p-3.5 text-xs text-slate-700 whitespace-pre-wrap font-sans leading-relaxed"></pre>
+
+              <!-- Action Buttons: Helpline WhatsApp (02269645867), Save Codes via SMS, Email -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <a id="whatsappHelplineBtn" href="https://wa.me/912269645867" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs py-2.5 px-3 rounded-xl text-center shadow-xs transition">
+                  💬 Send on Helpline WhatsApp
+                </a>
+                <a id="smsCustomerCodesBtn" href="#" class="bg-[#0c4a6e] hover:bg-[#075985] text-white font-extrabold text-xs py-2.5 px-3 rounded-xl text-center shadow-xs transition">
+                  📩 Save Codes via SMS
+                </a>
+                <a id="emailHelplineBtn" href="mailto:Chotubatteryhouse9@gmail.com" class="bg-[#f59e0b] hover:bg-[#d97706] text-[#0c4a6e] font-extrabold text-xs py-2.5 px-3 rounded-xl text-center shadow-xs transition">
+                  ✉️ Send via Email
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN (5 cols): CUSTOMER LIVE COMPLAINTS & CODES -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0284c7]">Live Status &amp; Secret Codes</span>
+                  <h3 class="text-base sm:text-lg font-extrabold text-[#0c4a6e]">मेरी कंप्लेंट्स एवं कोड्स</h3>
+                </div>
+                <span id="customerComplaintCountBadge" class="bg-[#fef3c7] text-[#b45309] font-extrabold text-xs px-3 py-1 rounded-full">
+                  0 Total
+                </span>
+              </div>
+              <p class="text-xs text-slate-500 mt-1">
+                जब तक आप अपना सही <strong>Happy Code</strong> नहीं बताएंगे, कंप्लेंट बंद नहीं होगी।
+              </p>
+            </div>
+
+            <div id="customerComplaintsContainer" class="space-y-4"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 2: TECHNICIAN LOGIN & WORKBENCH                             -->
+    <!-- =================================================================== -->
+    <section id="technicianSection" class="hidden space-y-6">
+
+      <!-- 2A. Technician Login Box -->
+      <div id="techAuthWrapper" class="max-w-md mx-auto bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="bg-[#e0f2fe] border-b border-[#bae6fd] px-6 py-4">
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0284c7]">Field Engineer Access</span>
+          <h2 class="text-lg font-extrabold text-[#0c4a6e]">टेक्निशियन लॉगिन (Technician Login)</h2>
+        </div>
+
+        <form id="techLoginForm" class="p-6 space-y-4">
+          <div>
+            <label for="techIdInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+              Technician ID <span class="text-red-500">*</span>
+            </label>
+            <input type="text" id="techIdInput" required placeholder="उदाहरण: TECH01" class="w-full uppercase rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-bold text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+          </div>
+
+          <div>
+            <label for="techPinInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+              Security PIN <span class="text-red-500">*</span>
+            </label>
+            <input type="password" id="techPinInput" required placeholder="4-अंकों का पिन दर्ज करें" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+          </div>
+
+          <div class="bg-[#f0f9ff] border border-[#bae6fd] rounded-xl p-3 text-[11px] text-[#0c4a6e]">
+            <strong>Demo IDs:</strong> <code>TECH01</code> / PIN: <code>1234</code> • <code>TECH02</code> / PIN: <code>5678</code> • <code>TECH03</code> / PIN: <code>9012</code>
+          </div>
+
+          <button type="submit" class="w-full bg-gradient-to-r from-[#0c4a6e] to-[#0284c7] hover:from-[#075985] hover:to-[#0369a1] text-white font-extrabold text-sm py-3 px-5 rounded-xl shadow-sm transition cursor-pointer">
+            Technician Dashboard खोलें →
+          </button>
+        </form>
+      </div>
+
+      <!-- 2B. Logged-In Technician Dashboard -->
+      <div id="techDashboardWrapper" class="hidden space-y-5">
+        <div class="bg-white border border-slate-200 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0284c7]">Assigned Field Complaints</span>
+            <h2 class="text-lg sm:text-xl font-extrabold text-[#0c4a6e]">
+              टेक्निशियन: <span id="dashTechNameLabel"></span> (<span id="dashTechIdLabel" class="font-mono"></span>)
+            </h2>
+            <p class="text-xs text-slate-600 mt-0.5">
+              आपको केवल Owner द्वारा ट्रांसफर की गई कंप्लेंट्स दिख रही हैं। बिना कस्टमर कोड के कंप्लेंट बंद नहीं होगी।
+            </p>
+          </div>
+          <button type="button" id="techLogoutBtn" class="bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 border border-slate-300 font-bold text-xs px-4 py-2.5 rounded-xl self-start sm:self-center cursor-pointer">
+            Logout 🚪
+          </button>
+        </div>
+
+        <div id="techComplaintsContainer" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 3: OWNER MASTER CONTROL PANEL (PIN: 0000)                   -->
+    <!-- =================================================================== -->
+    <section id="ownerSection" class="hidden space-y-6">
+
+      <!-- 3A. Owner Login Card -->
+      <div id="ownerAuthWrapper" class="max-w-md mx-auto bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+        <div class="bg-[#fef3c7] border-b border-[#fde68a] px-6 py-4">
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#b45309]">CHOTU ENTERPRISES Admin</span>
+          <h2 class="text-lg font-extrabold text-[#0c4a6e]">ओनर मास्टर लॉगिन (Owner Login)</h2>
+        </div>
+
+        <form id="ownerLoginForm" class="p-6 space-y-4">
+          <div>
+            <label for="ownerPinInput" class="block text-xs sm:text-sm font-bold text-slate-700 mb-1">
+              Owner Master PIN <span class="text-red-500">*</span>
+            </label>
+            <input type="password" id="ownerPinInput" required placeholder="Owner PIN दर्ज करें (Default: 0000)" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#0284c7] focus:ring-2 focus:ring-[#0284c7]/20 outline-none" />
+          </div>
+
+          <button type="submit" class="w-full bg-[#f59e0b] hover:bg-[#d97706] text-[#0c4a6e] font-extrabold text-sm py-3 px-5 rounded-xl shadow-sm transition cursor-pointer">
+            Owner Master Panel खोलें →
+          </button>
+        </form>
+      </div>
+
+      <!-- 3B. Logged-In Owner Dashboard -->
+      <div id="ownerDashboardWrapper" class="hidden space-y-6">
+
+        <!-- Owner Top Summary & Add Technician -->
+        <div class="bg-white border border-slate-200 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#b45309]">Owner Master Control</span>
+            <h2 class="text-lg sm:text-xl font-extrabold text-[#0c4a6e]">CHOTU ENTERPRISES — सभी कंप्लेंट्स एवं टेक्निशियन ट्रांसफर</h2>
+            <p class="text-xs text-slate-600 mt-0.5">
+              नई कंप्लेंट को टेक्निशियन को असाइन करें, या <strong>Unhappy Code</strong> आने पर दूसरे टेक्निशियन को ट्रांसफर करें।
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="ownerLogoutBtn" class="bg-slate-100 hover:bg-red-50 text-slate-700 hover:text-red-700 border border-slate-300 font-bold text-xs px-4 py-2.5 rounded-xl cursor-pointer">
+              Logout 🚪
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Stats Row -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-xs">
+            <p class="text-xs font-bold text-slate-500">कुल कंप्लेंट्स (Total)</p>
+            <p id="statTotalCount" class="text-2xl font-extrabold text-[#0c4a6e] mt-1">0</p>
+          </div>
+          <div class="bg-[#fffbeb] border border-[#fde68a] rounded-2xl p-4 shadow-xs">
+            <p class="text-xs font-bold text-[#b45309]">नई / अनअसाइन्ड (New)</p>
+            <p id="statNewCount" class="text-2xl font-extrabold text-[#d97706] mt-1">0</p>
+          </div>
+          <div class="bg-rose-50 border border-rose-200 rounded-2xl p-4 shadow-xs">
+            <p class="text-xs font-bold text-rose-700">Unhappy Return (Re-Assign)</p>
+            <p id="statUnhappyCount" class="text-2xl font-extrabold text-rose-700 mt-1">0</p>
+          </div>
+          <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 shadow-xs">
+            <p class="text-xs font-bold text-emerald-700">सॉल्व हो चुकी (Solved)</p>
+            <p id="statSolvedCount" class="text-2xl font-extrabold text-emerald-700 mt-1">0</p>
+          </div>
+        </div>
+
+        <!-- Add New Technician Bar -->
+        <div class="bg-white border border-slate-200 rounded-3xl p-5 shadow-sm">
+          <h3 class="text-sm font-extrabold text-[#0c4a6e] mb-3">➕ नया टेक्निशियन जोड़ें (Add Technician)</h3>
+          <form id="addTechForm" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+            <input type="text" id="newTechName" required placeholder="टेक्निशियन का नाम" class="rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm outline-none focus:border-[#0284c7]" />
+            <input type="tel" id="newTechPhone" required maxlength="10" placeholder="10-अंकों का मोबाइल नंबर" class="rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm outline-none focus:border-[#0284c7]" />
+            <input type="text" id="newTechId" required placeholder="ID (जैसे: TECH04)" class="uppercase rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm outline-none focus:border-[#0284c7]" />
+            <div class="flex gap-2">
+              <input type="text" id="newTechPin" required maxlength="6" placeholder="PIN (जैसे: 4321)" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm outline-none focus:border-[#0284c7]" />
+              <button type="submit" class="bg-[#0c4a6e] hover:bg-[#075985] text-white font-extrabold text-xs px-4 py-2 rounded-xl shrink-0 cursor-pointer">
+                Add
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Filter Tabs + Complaints List -->
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-owner-filter="ALL" class="owner-filter-btn bg-[#0c4a6e] text-white font-bold text-xs px-3.5 py-2 rounded-xl cursor-pointer">All Complaints</button>
+            <button type="button" data-owner-filter="NEW_UNASSIGNED" class="owner-filter-btn bg-white border border-slate-300 text-slate-700 font-bold text-xs px-3.5 py-2 rounded-xl cursor-pointer">🆕 New / Unassigned</button>
+            <button type="button" data-owner-filter="UNHAPPY_RETURNED" class="owner-filter-btn bg-white border border-slate-300 text-slate-700 font-bold text-xs px-3.5 py-2 rounded-xl cursor-pointer">⚠️ Unhappy Returned</button>
+            <button type="button" data-owner-filter="ASSIGNED" class="owner-filter-btn bg-white border border-slate-300 text-slate-700 font-bold text-xs px-3.5 py-2 rounded-xl cursor-pointer">🔧 Live Assigned</button>
+            <button type="button" data-owner-filter="SOLVED" class="owner-filter-btn bg-white border border-slate-300 text-slate-700 font-bold text-xs px-3.5 py-2 rounded-xl cursor-pointer">✓ Solved</button>
+          </div>
+
+          <div id="ownerComplaintsContainer" class="space-y-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- INVOICE VIEWER MODAL (FOR CUSTOMER, TECHNICIAN & OWNER)             -->
+    <!-- =================================================================== -->
+    <div id="invoiceViewerModal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-4">
+      <div class="bg-white border border-slate-200 rounded-3xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+        <div class="bg-[#0c4a6e] text-white px-5 py-4 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <p class="text-[11px] uppercase tracking-wider text-[#fbbf24] font-extrabold">Attached Customer Invoice</p>
+            <h3 id="modalInvoiceTitle" class="text-sm sm:text-base font-extrabold truncate">Invoice Preview</h3>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <a id="modalInvoiceDownloadBtn" href="#" download="invoice" class="bg-[#f59e0b] hover:bg-[#d97706] text-[#0c4a6e] font-extrabold text-xs px-3 py-1.5 rounded-xl transition">
+              Download
+            </a>
+            <button type="button" id="closeInvoiceModalBtn" class="bg-white/15 hover:bg-white/25 text-white font-bold text-xs px-3 py-1.5 rounded-xl cursor-pointer">
+              Close ✕
+            </button>
+          </div>
+        </div>
+        <div class="p-4 sm:p-6 overflow-auto flex-1 bg-slate-100 flex items-center justify-center">
+          <img id="modalInvoiceImg" src="" alt="Uploaded Invoice" class="hidden max-w-full max-h-[68vh] rounded-xl shadow-sm border border-slate-300 bg-white" />
+          <iframe id="modalInvoicePdf" src="" title="Uploaded Invoice PDF" class="hidden w-full h-[65vh] rounded-xl border border-slate-300 bg-white"></iframe>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- CLEAN CLASSIC FOOTER                                                  -->
+  <!-- ===================================================================== -->
+  <footer class="bg-white border-t border-slate-200 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-[#e0f2fe] border border-[#bae6fd] flex items-center justify-center font-extrabold text-[#0c4a6e]">
+          ☀️
+        </div>
+        <div>
+          <p class="font-extrabold text-[#0c4a6e] text-sm">CHOTU ENTERPRISES SOLAR DIVISION</p>
+          <p>Solar Panels • On-Grid / Hybrid Inverters • Tubular Batteries</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 font-semibold">
+        <a href="tel:02269645867" class="text-[#0c4a6e] hover:text-[#0284c7]">📞 Helpline: 02269645867</a>
+        <a href="https://wa.me/912269645867" target="_blank" rel="noopener" class="text-emerald-700 hover:underline">💬 WhatsApp Support</a>
+        <a href="mailto:Chotubatteryhouse9@gmail.com" class="text-[#b45309] hover:underline">✉️ Chotubatteryhouse9@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT LOGIC + OPTIONAL REAL-TIME FIREBASE SYNC                   -->
+  <!-- ===================================================================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, updateDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const HELPLINE_WA_NUMBER = '912269645867';
+    const HELPLINE_EMAIL = 'Chotubatteryhouse9@gmail.com';
+    const OWNER_MASTER_PIN = '0000';
+
+    const STORAGE_KEYS = {
+      CUSTOMERS: 'ce_solar_customers_v1',
+      COMPLAINTS: 'ce_solar_complaints_v1',
+      TECHNICIANS: 'ce_solar_technicians_v1',
+    };
+
+    const DEFAULT_TECHNICIANS = [
+      { id: 'TECH01', name: 'Rajesh Sharma', phone: '9839001101', pin: '1234' },
+      { id: 'TECH02', name: 'Amit Verma', phone: '9839001102', pin: '5678' },
+      { id: 'TECH03', name: 'Sandeep Yadav', phone: '9839001103', pin: '9012' },
+    ];
+
+    let customers = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOMERS) || '[]');
+    let complaints = JSON.parse(localStorage.getItem(STORAGE_KEYS.COMPLAINTS) || '[]');
+    let technicians = JSON.parse(localStorage.getItem(STORAGE_KEYS.TECHNICIANS) || 'null') || [...DEFAULT_TECHNICIANS];
+
+    let loggedInCustomer = null;
+    let loggedInTech = null;
+    let isOwnerLoggedIn = false;
+    let ownerFilter = 'ALL';
+    let lastBookingCopyText = '';
+    let uploadedInvoiceAttachment = null;
+
+    // Optional Firebase Real-Time Sync Setup
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'chotu-solar-portal';
+
+    async function initCloudSync() {
+      try {
+        if (typeof __firebase_config === 'undefined' || !__firebase_config) return;
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+        currentUser = auth.currentUser;
+        if (!currentUser) return;
+
+        onSnapshot(
+          collection(db, 'artifacts', appId, 'public', 'data', 'complaints'),
+          (snap) => {
+            const cloudList = [];
+            snap.forEach((d) => cloudList.push(d.data()));
+            if (cloudList.length > 0) {
+              cloudList.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+              complaints = cloudList;
+              saveToLocal();
+              renderAll();
+            }
+          },
+          (err) => console.warn('Cloud complaints listener warning:', err)
+        );
+      } catch (err) {
+        console.warn('Running in local-first mode:', err);
+      }
+    }
+
+    function saveToLocal() {
+      localStorage.setItem(STORAGE_KEYS.CUSTOMERS, JSON.stringify(customers));
+      localStorage.setItem(STORAGE_KEYS.COMPLAINTS, JSON.stringify(complaints));
+      localStorage.setItem(STORAGE_KEYS.TECHNICIANS, JSON.stringify(technicians));
+    }
+
+    function esc(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function showToast(msg, isError = false) {
+      const banner = document.getElementById('toastBanner');
+      const textEl = document.getElementById('toastMessage');
+      textEl.textContent = msg;
+      banner.classList.remove('hidden', 'bg-[#0c4a6e]', 'bg-red-800');
+      banner.classList.add(isError ? 'bg-red-800' : 'bg-[#0c4a6e]');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => banner.classList.add('hidden'), 4200);
+    }
+
+    function buildSmsHref(phone, bodyText) {
+      const cleanPhone = String(phone || '').replace(/\D/g, '');
+      const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+      const sep = isIOS ? '&' : '?';
+      return `sms:+91${cleanPhone}${sep}body=${encodeURIComponent(bodyText)}`;
+    }
+
+    function generateComplaintId() {
+      const year = new Date().getFullYear();
+      const rand = Math.floor(1000 + Math.random() * 9000);
+      return `CE-${year}-${rand}`;
+    }
+
+    function generateDualCodes() {
+      const happy = String(Math.floor(1000 + Math.random() * 9000));
+      let unhappy = String(Math.floor(1000 + Math.random() * 9000));
+      while (unhappy === happy) {
+        unhappy = String(Math.floor(1000 + Math.random() * 9000));
+      }
+      return { happyCode: happy, unhappyCode: unhappy };
+    }
+
+    // Check if selected Service Category is Solar-based
+    function isSolarServiceType(serviceType) {
+      return String(serviceType || '').toLowerCase().includes('solar') &&
+        !String(serviceType || '').toLowerCase().includes('battery');
+    }
+
+    function updateBookingConditionalFields() {
+      const serviceSelect = document.getElementById('serviceTypeInput');
+      const meterWrapper = document.getElementById('solarMeterFieldWrapper');
+      const invoiceWrapper = document.getElementById('nonSolarInvoiceWrapper');
+      if (!serviceSelect || !meterWrapper || !invoiceWrapper) return;
+
+      if (isSolarServiceType(serviceSelect.value)) {
+        meterWrapper.classList.remove('hidden');
+        invoiceWrapper.classList.add('hidden');
+      } else {
+        meterWrapper.classList.add('hidden');
+        invoiceWrapper.classList.remove('hidden');
+      }
+    }
+
+    function compressInvoiceImage(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error('File read error'));
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onerror = () => reject(new Error('Image load error'));
+          img.onload = () => {
+            const maxDim = 1000;
+            let w = img.width;
+            let h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w > h) {
+                h = Math.round((h * maxDim) / w);
+                w = maxDim;
+              } else {
+                w = Math.round((w * maxDim) / h);
+                h = maxDim;
+              }
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, w, h);
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve({
+              name: file.name,
+              type: 'image/jpeg',
+              dataUrl: canvas.toDataURL('image/jpeg', 0.68),
+            });
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function clearUploadedInvoice() {
+      uploadedInvoiceAttachment = null;
+      const fileInp = document.getElementById('invoiceFileInput');
+      const prevBox = document.getElementById('invoicePreviewContainer');
+      const imgPrev = document.getElementById('invoiceImagePreview');
+      const pdfBadge = document.getElementById('invoicePdfBadge');
+      if (fileInp) fileInp.value = '';
+      if (prevBox) prevBox.classList.add('hidden');
+      if (imgPrev) {
+        imgPrev.src = '';
+        imgPrev.classList.add('hidden');
+      }
+      if (pdfBadge) pdfBadge.classList.add('hidden');
+    }
+
+    function openInvoiceViewerModal(complaintId) {
+      const c = complaints.find((item) => item.complaintId === complaintId);
+      if (!c || !c.invoiceFileData) {
+        showToast('इस कंप्लेंट के साथ कोई इनवॉइस फ़ाइल अपलोड नहीं है।', true);
+        return;
+      }
+      const modal = document.getElementById('invoiceViewerModal');
+      const titleEl = document.getElementById('modalInvoiceTitle');
+      const imgEl = document.getElementById('modalInvoiceImg');
+      const pdfEl = document.getElementById('modalInvoicePdf');
+      const dlBtn = document.getElementById('modalInvoiceDownloadBtn');
+
+      titleEl.textContent = `${c.complaintId} — ${c.invoiceFileName || 'Customer Invoice'}`;
+      dlBtn.href = c.invoiceFileData;
+      dlBtn.download = c.invoiceFileName || `${c.complaintId}_invoice`;
+
+      imgEl.classList.add('hidden');
+      pdfEl.classList.add('hidden');
+      imgEl.src = '';
+      pdfEl.src = '';
+
+      if (String(c.invoiceFileType || '').includes('pdf') || String(c.invoiceFileData).startsWith('data:application/pdf')) {
+        pdfEl.src = c.invoiceFileData;
+        pdfEl.classList.remove('hidden');
+      } else {
+        imgEl.src = c.invoiceFileData;
+        imgEl.classList.remove('hidden');
+      }
+
+      modal.classList.remove('hidden');
+    }
+
+    function buildVerificationBadgeHtml(c, includeViewButton = true) {
+      if (isSolarServiceType(c.serviceType)) {
+        return `
+          <div class="mt-2 inline-flex flex-wrap items-center gap-1.5 bg-[#f0f9ff] border border-[#bae6fd] text-[#0c4a6e] px-3 py-1 rounded-xl text-xs">
+            <span class="font-bold">मीटर खाता संख्या (Meter A/C):</span>
+            <span class="font-mono font-extrabold">${esc(c.meterAccountNumber || 'N/A')}</span>
+          </div>
+        `;
+      }
+
+      const invNumText = c.invoiceNumber ? `<span class="font-mono font-extrabold">${esc(c.invoiceNumber)}</span>` : '';
+      const hasFile = Boolean(c.invoiceFileData);
+      const fileLabel = hasFile
+        ? `<span class="font-bold text-emerald-800">📎 ${esc(c.invoiceFileName || 'Invoice Attached')}</span>`
+        : '';
+      const viewBtn =
+        hasFile && includeViewButton
+          ? `<button type="button" data-view-invoice-id="${esc(c.complaintId)}" class="view-invoice-btn ml-1 bg-[#0c4a6e] hover:bg-[#075985] text-white font-extrabold text-[11px] px-2.5 py-1 rounded-lg cursor-pointer">View Invoice</button>`
+          : '';
+
+      return `
+        <div class="mt-2 inline-flex flex-wrap items-center gap-2 bg-[#fffbeb] border border-[#fde68a] text-[#92400e] px-3 py-1.5 rounded-xl text-xs">
+          <span class="font-bold">इनवॉइस विवरण:</span>
+          ${invNumText ? `<span>No: ${invNumText}</span>` : ''}
+          ${invNumText && hasFile ? `<span>|</span>` : ''}
+          ${fileLabel}
+          ${!invNumText && !hasFile ? `<span>N/A</span>` : ''}
+          ${viewBtn}
+        </div>
+      `;
+    }
+
+    // Top Navigation Switcher
+    function switchPortal(portal) {
+      const sections = {
+        customer: document.getElementById('customerSection'),
+        technician: document.getElementById('technicianSection'),
+        owner: document.getElementById('ownerSection'),
+      };
+      const buttons = {
+        customer: document.getElementById('navCustomerBtn'),
+        technician: document.getElementById('navTechnicianBtn'),
+        owner: document.getElementById('navOwnerBtn'),
+      };
+
+      Object.keys(sections).forEach((key) => {
+        if (key === portal) {
+          sections[key].classList.remove('hidden');
+          buttons[key].className = 'nav-tab-btn bg-[#f59e0b] text-[#0c4a6e] font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl shadow-xs transition cursor-pointer';
+        } else {
+          sections[key].classList.add('hidden');
+          buttons[key].className = 'nav-tab-btn bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl transition cursor-pointer';
+        }
+      });
+      renderAll();
+    }
+
+    function switchCustomerAuthTab(mode) {
+      const regBtn = document.getElementById('tabCustomerRegisterBtn');
+      const logBtn = document.getElementById('tabCustomerLoginBtn');
+      const regForm = document.getElementById('customerRegisterForm');
+      const logForm = document.getElementById('customerLoginForm');
+
+      if (mode === 'register') {
+        regBtn.className = 'bg-[#0c4a6e] text-white font-extrabold text-xs sm:text-sm py-2.5 px-3 rounded-xl shadow-xs transition cursor-pointer';
+        logBtn.className = 'text-slate-700 hover:text-[#0c4a6e] font-bold text-xs sm:text-sm py-2.5 px-3 rounded-xl transition cursor-pointer';
+        regForm.classList.remove('hidden');
+        logForm.classList.add('hidden');
+      } else {
+        logBtn.className = 'bg-[#0c4a6e] text-white font-extrabold text-xs sm:text-sm py-2.5 px-3 rounded-xl shadow-xs transition cursor-pointer';
+        regBtn.className = 'text-slate-700 hover:text-[#0c4a6e] font-bold text-xs sm:text-sm py-2.5 px-3 rounded-xl transition cursor-pointer';
+        logForm.classList.remove('hidden');
+        regForm.classList.add('hidden');
+      }
+    }
+
+    // =====================================================================
+    // RENDER FUNCTIONS (CUSTOMER, TECHNICIAN, OWNER)
+    // =====================================================================
+    function renderCustomerDashboard() {
+      const authWrap = document.getElementById('customerAuthWrapper');
+      const dashWrap = document.getElementById('customerDashboardWrapper');
+
+      if (!loggedInCustomer) {
+        authWrap.classList.remove('hidden');
+        dashWrap.classList.add('hidden');
+        return;
+      }
+
+      authWrap.classList.add('hidden');
+      dashWrap.classList.remove('hidden');
+
+      document.getElementById('dashCustNameLabel').textContent = loggedInCustomer.name;
+      document.getElementById('dashCustMobileLabel').textContent = `+91 ${loggedInCustomer.mobile}`;
+      document.getElementById('dashCustAddrLabel').textContent = loggedInCustomer.address;
+
+      const myList = complaints.filter((c) => c.mobile === loggedInCustomer.mobile);
+      document.getElementById('customerComplaintCountBadge').textContent = `${myList.length} Total`;
+
+      const container = document.getElementById('customerComplaintsContainer');
+      if (myList.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white border border-slate-200 rounded-3xl p-6 text-center text-xs sm:text-sm text-slate-500">
+            अभी तक आपकी कोई कंप्लेंट दर्ज नहीं है। बाईं ओर दिए फॉर्म से अपनी पहली सर्विस बुक करें।
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = myList
+        .map((c) => {
+          const isSolved = c.status === 'SOLVED';
+          const isUnhappyReturned = c.status === 'UNHAPPY_RETURNED';
+          const verificationHtml = buildVerificationBadgeHtml(c, true);
+          let statusBadge = '';
+
+          if (isSolved) {
+            statusBadge = `<span class="bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-extrabold px-3 py-1 rounded-full">✓ SOLVED &amp; CLOSED</span>`;
+          } else if (isUnhappyReturned) {
+            statusBadge = `<span class="bg-rose-100 text-rose-800 border border-rose-200 text-xs font-extrabold px-3 py-1 rounded-full">⚠️ RE-ASSIGNING (Owner को वापस भेजा गया)</span>`;
+          } else if (c.assignedTechId) {
+            statusBadge = `<span class="bg-[#e0f2fe] text-[#0c4a6e] border border-[#bae6fd] text-xs font-extrabold px-3 py-1 rounded-full">🔧 LIVE — ${esc(c.assignedTechName)}</span>`;
+          } else {
+            statusBadge = `<span class="bg-[#fef3c7] text-[#b45309] border border-[#fde68a] text-xs font-extrabold px-3 py-1 rounded-full">⏳ LIVE — Owner के पास</span>`;
+          }
+
+          return `
+            <div class="bg-white border ${isSolved ? 'border-emerald-200' : 'border-slate-200'} rounded-3xl p-5 shadow-sm space-y-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+                <div>
+                  <span class="text-xs font-mono font-extrabold text-[#0284c7]">${esc(c.complaintId)}</span>
+                  <h4 class="text-sm sm:text-base font-extrabold text-[#0c4a6e]">${esc(c.serviceType)}</h4>
+                  ${verificationHtml}
+                </div>
+                <div>${statusBadge}</div>
+              </div>
+
+              <div class="text-xs text-slate-700 space-y-1">
+                <p><strong>📅 Appointment:</strong> ${esc(c.date)} | ${esc(c.timeSlot)}</p>
+                <p><strong>📍 Location:</strong> ${esc(c.address)}</p>
+                ${
+                  c.assignedTechId
+                    ? `<p class="text-[#0c4a6e] font-bold">👨‍🔧 Technician: ${esc(c.assignedTechName)} (${esc(c.assignedTechId)}) — 📞 ${esc(c.assignedTechPhone || '')}</p>`
+                    : ''
+                }
+              </div>
+
+              <!-- Secret Codes Box -->
+              <div class="grid grid-cols-2 gap-2.5 pt-1">
+                <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-2.5 text-center">
+                  <span class="block text-[10px] font-extrabold uppercase text-emerald-800">😊 Happy Code</span>
+                  <span class="text-lg font-mono font-extrabold text-emerald-900 tracking-widest">${esc(c.happyCode)}</span>
+                </div>
+                <div class="bg-rose-50 border border-rose-200 rounded-2xl p-2.5 text-center">
+                  <span class="block text-[10px] font-extrabold uppercase text-rose-800">😟 Unhappy Code</span>
+                  <span class="text-lg font-mono font-extrabold text-rose-900 tracking-widest">${esc(c.unhappyCode)}</span>
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function renderTechnicianDashboard() {
+      const authWrap = document.getElementById('techAuthWrapper');
+      const dashWrap = document.getElementById('techDashboardWrapper');
+
+      if (!loggedInTech) {
+        authWrap.classList.remove('hidden');
+        dashWrap.classList.add('hidden');
+        return;
+      }
+
+      authWrap.classList.add('hidden');
+      dashWrap.classList.remove('hidden');
+      document.getElementById('dashTechNameLabel').textContent = loggedInTech.name;
+      document.getElementById('dashTechIdLabel').textContent = loggedInTech.id;
+
+      const myJobs = complaints.filter((c) => c.assignedTechId === loggedInTech.id);
+      const container = document.getElementById('techComplaintsContainer');
+
+      if (myJobs.length === 0) {
+        container.innerHTML = `
+          <div class="md:col-span-2 bg-white border border-slate-200 rounded-3xl p-8 text-center text-sm text-slate-500">
+            अभी आपके नाम पर कोई लाइव कंप्लेंट असाइन नहीं है। Owner द्वारा कंप्लेंट ट्रांसफर करते ही यहाँ दिखने लगेगी।
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = myJobs
+        .map((c) => {
+          const isSolved = c.status === 'SOLVED';
+          const verificationHtml = buildVerificationBadgeHtml(c, true);
+          return `
+            <div class="bg-white border ${isSolved ? 'border-emerald-200' : 'border-[#fcd34d]'} rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+                <div>
+                  <span class="text-xs font-mono font-extrabold text-[#0284c7]">${esc(c.complaintId)}</span>
+                  <h3 class="text-base font-extrabold text-[#0c4a6e]">${esc(c.serviceType)}</h3>
+                  ${verificationHtml}
+                </div>
+                <div>
+                  ${
+                    isSolved
+                      ? `<span class="bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-extrabold px-3 py-1 rounded-full">✓ SOLVED &amp; CLOSED</span>`
+                      : `<span class="bg-red-50 text-red-700 border border-red-200 text-xs font-extrabold px-3 py-1 rounded-full">🔴 LIVE — कोड के बिना बंद नहीं होगी</span>`
+                  }
+                </div>
+              </div>
+
+              <div class="text-xs sm:text-sm text-slate-700 space-y-1.5">
+                <p><strong>👤 Customer:</strong> ${esc(c.name)} (<span class="font-bold text-[#0c4a6e]">+91 ${esc(c.mobile)}</span>)</p>
+                <p><strong>📅 Appointment:</strong> ${esc(c.date)} | ${esc(c.timeSlot)}</p>
+                <p><strong>📍 Location:</strong> ${esc(c.address)}</p>
+                ${c.notes ? `<p><strong>📝 Problem:</strong> ${esc(c.notes)}</p>` : ''}
+                <p class="text-xs text-slate-500">🔒 Customer Secret Codes: <span class="font-mono font-bold">**** / ****</span> (कस्टमर से पूछें)</p>
+              </div>
+
+              <div class="flex flex-wrap gap-2">
+                <a href="tel:${esc(c.mobile)}" class="bg-[#0c4a6e] hover:bg-[#075985] text-white font-bold text-xs px-3.5 py-2 rounded-xl">
+                  📞 Call Customer
+                </a>
+                <a href="https://wa.me/91${esc(c.mobile)}" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3.5 py-2 rounded-xl">
+                  💬 WhatsApp Customer
+                </a>
+              </div>
+
+              ${
+                !isSolved
+                  ? `
+                  <div class="pt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <!-- Happy Code Verification -->
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3 space-y-2">
+                      <label class="block text-[11px] font-extrabold text-emerald-900">😊 काम पूरा हुआ? Happy Code डालें:</label>
+                      <div class="flex gap-1.5">
+                        <input type="text" maxlength="4" placeholder="4-digit" id="happyInp_${esc(c.complaintId)}" class="w-full rounded-xl border border-emerald-300 bg-white px-2.5 py-1.5 text-sm font-mono font-extrabold text-center tracking-widest outline-none" />
+                        <button type="button" data-action="verify-happy" data-cid="${esc(c.complaintId)}" class="tech-code-btn bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs px-3 py-1.5 rounded-xl shrink-0 cursor-pointer">
+                          Close ✓
+                        </button>
+                      </div>
+                    </div>
+
+                    <!-- Unhappy Code Return to Owner -->
+                    <div class="bg-rose-50 border border-rose-200 rounded-2xl p-3 space-y-2">
+                      <label class="block text-[11px] font-extrabold text-rose-900">😟 काम नहीं हो पाया? Unhappy Code:</label>
+                      <div class="flex gap-1.5">
+                        <input type="text" maxlength="4" placeholder="4-digit" id="unhappyInp_${esc(c.complaintId)}" class="w-full rounded-xl border border-rose-300 bg-white px-2.5 py-1.5 text-sm font-mono font-extrabold text-center tracking-widest outline-none" />
+                        <button type="button" data-action="verify-unhappy" data-cid="${esc(c.complaintId)}" class="tech-code-btn bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs px-3 py-1.5 rounded-xl shrink-0 cursor-pointer">
+                          Return ↩
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                `
+                  : ''
+              }
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function renderOwnerDashboard() {
+      const authWrap = document.getElementById('ownerAuthWrapper');
+      const dashWrap = document.getElementById('ownerDashboardWrapper');
+
+      if (!isOwnerLoggedIn) {
+        authWrap.classList.remove('hidden');
+        dashWrap.classList.add('hidden');
+        return;
+      }
+
+      authWrap.classList.add('hidden');
+      dashWrap.classList.remove('hidden');
+
+      document.getElementById('statTotalCount').textContent = complaints.length;
+      document.getElementById('statNewCount').textContent = complaints.filter((c) => c.status === 'NEW_UNASSIGNED').length;
+      document.getElementById('statUnhappyCount').textContent = complaints.filter((c) => c.status === 'UNHAPPY_RETURNED').length;
+      document.getElementById('statSolvedCount').textContent = complaints.filter((c) => c.status === 'SOLVED').length;
+
+      const filtered = complaints.filter((c) => {
+        if (ownerFilter === 'ALL') return true;
+        return c.status === ownerFilter;
+      });
+
+      const container = document.getElementById('ownerComplaintsContainer');
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white border border-slate-200 rounded-3xl p-8 text-center text-sm text-slate-500">
+            इस फ़िल्टर में कोई कंप्लेंट नहीं है।
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered
+        .map((c) => {
+          const verificationHtml = buildVerificationBadgeHtml(c, true);
+          let badge = '';
+          if (c.status === 'NEW_UNASSIGNED') {
+            badge = `<span class="bg-[#fef3c7] text-[#b45309] border border-[#fde68a] text-xs font-extrabold px-3 py-1 rounded-full">🆕 NEW — अनअसाइन्ड</span>`;
+          } else if (c.status === 'UNHAPPY_RETURNED') {
+            badge = `<span class="bg-rose-100 text-rose-800 border border-rose-300 text-xs font-extrabold px-3 py-1 rounded-full">⚠️ UNHAPPY RETURNED — दूसरे टेक्निशियन को भेजें</span>`;
+          } else if (c.status === 'ASSIGNED') {
+            badge = `<span class="bg-[#e0f2fe] text-[#0c4a6e] border border-[#bae6fd] text-xs font-extrabold px-3 py-1 rounded-full">🔧 LIVE — ${esc(c.assignedTechName)} (${esc(c.assignedTechId)})</span>`;
+          } else {
+            badge = `<span class="bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-extrabold px-3 py-1 rounded-full">✓ SOLVED</span>`;
+          }
+
+          const techOptions = technicians
+            .map(
+              (t) =>
+                `<option value="${esc(t.id)}" ${c.assignedTechId === t.id ? 'selected' : ''}>${esc(t.name)} (${esc(t.id)}) - ${esc(t.phone)}</option>`
+            )
+            .join('');
+
+          const verificationSummary = isSolarServiceType(c.serviceType)
+            ? `मीटर खाता संख्या: ${c.meterAccountNumber || 'N/A'}`
+            : `इनवॉइस: ${c.invoiceNumber || (c.invoiceFileName ? 'Attached (' + c.invoiceFileName + ')' : 'N/A')}`;
+
+          const customerMsgText =
+            `नमस्ते ${c.name}, CHOTU ENTERPRISES SOLAR DIVISION में आपकी सर्विस (${c.complaintId} - ${c.serviceType} | ${verificationSummary}) दर्ज है।\n` +
+            `• काम पूरा होने पर Happy Code: ${c.happyCode}\n` +
+            `• काम न हो पाने पर Unhappy Code: ${c.unhappyCode}\n` +
+            `हेल्पलाइन: 02269645867`;
+
+          const smsHref = buildSmsHref(c.mobile, customerMsgText);
+          const waHref = `https://wa.me/91${c.mobile}?text=${encodeURIComponent(customerMsgText)}`;
+
+          return `
+            <div class="bg-white border ${c.status === 'UNHAPPY_RETURNED' ? 'border-rose-300 ring-2 ring-rose-100' : 'border-slate-200'} rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-xs font-mono font-extrabold text-[#0284c7]">${esc(c.complaintId)}</span>
+                    <span class="text-xs text-slate-400">• ${esc(c.date)} (${esc(c.timeSlot)})</span>
+                  </div>
+                  <h3 class="text-base sm:text-lg font-extrabold text-[#0c4a6e]">
+                    ${esc(c.name)} — <span class="text-[#0284c7]">+91 ${esc(c.mobile)}</span>
+                  </h3>
+                  <p class="text-xs font-bold text-slate-600 mt-0.5">🛠️ ${esc(c.serviceType)}</p>
+                  ${verificationHtml}
+                </div>
+                <div>${badge}</div>
+              </div>
+
+              ${
+                c.status === 'UNHAPPY_RETURNED'
+                  ? `<div class="bg-rose-50 border border-rose-200 rounded-2xl px-4 py-2.5 text-xs text-rose-800 font-semibold">
+                      ⚠️ पिछले टेक्निशियन (<strong>${esc(c.lastReturnedByTech || 'Technician')}</strong>) ने कस्टमर से <strong>Unhappy Code</strong> लेकर यह केस वापस लौटाया है। कृपया नीचे से किसी दूसरे टेक्निशियन को ट्रांसफर करें।
+                    </div>`
+                  : ''
+              }
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-700">
+                <p><strong>📍 Location:</strong> ${esc(c.address)}</p>
+                <p>
+                  <strong>🔐 Customer Secret Codes:</strong>
+                  <span class="bg-emerald-100 text-emerald-900 font-mono font-extrabold px-2 py-0.5 rounded-lg">Happy: ${esc(c.happyCode)}</span>
+                  <span class="bg-rose-100 text-rose-900 font-mono font-extrabold px-2 py-0.5 rounded-lg ml-1">Unhappy: ${esc(c.unhappyCode)}</span>
+                </p>
+                ${c.notes ? `<p class="sm:col-span-2 text-slate-500"><strong>📝 Problem:</strong> ${esc(c.notes)}</p>` : ''}
+              </div>
+
+              <!-- Assign / Transfer Technician + Send Codes via SMS / WhatsApp -->
+              <div class="pt-3 border-t border-slate-100 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                ${
+                  c.status !== 'SOLVED'
+                    ? `
+                    <div class="flex flex-wrap items-center gap-2">
+                      <select id="assignSelect_${esc(c.complaintId)}" class="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-bold text-[#0c4a6e] outline-none focus:border-[#0284c7]">
+                        <option value="">-- टेक्निशियन चुनें --</option>
+                        ${techOptions}
+                      </select>
+                      <button type="button" data-cid="${esc(c.complaintId)}" class="owner-assign-btn bg-[#0c4a6e] hover:bg-[#075985] text-white font-extrabold text-xs px-4 py-2 rounded-xl cursor-pointer">
+                        ${c.assignedTechId ? 'Transfer Technician 🔄' : 'Assign Technician ✓'}
+                      </button>
+                    </div>
+                  `
+                    : `<span class="text-xs font-extrabold text-emerald-700">✓ यह कंप्लेंट Happy Code से सफलतापूर्वक बंद हो चुकी है।</span>`
+                }
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <a href="${smsHref}" class="bg-[#f0f9ff] hover:bg-[#e0f2fe] text-[#0c4a6e] border border-[#bae6fd] font-bold text-xs px-3 py-2 rounded-xl">
+                    📩 Send Codes via SMS
+                  </a>
+                  <a href="${waHref}" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3 py-2 rounded-xl">
+                    💬 Send Codes on WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function renderAll() {
+      renderCustomerDashboard();
+      renderTechnicianDashboard();
+      renderOwnerDashboard();
+    }
+
+    // =====================================================================
+    // EVENT LISTENERS ON DOM READY
+    // =====================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      initCloudSync();
+
+      // Set Default Date = Today
+      const dateInput = document.getElementById('serviceDateInput');
+      if (dateInput) {
+        const todayStr = new Date().toISOString().split('T')[0];
+        dateInput.min = todayStr;
+        dateInput.value = todayStr;
+      }
+
+      // Navigation Tabs
+      document.getElementById('navCustomerBtn').addEventListener('click', () => switchPortal('customer'));
+      document.getElementById('navTechnicianBtn').addEventListener('click', () => switchPortal('technician'));
+      document.getElementById('navOwnerBtn').addEventListener('click', () => switchPortal('owner'));
+
+      // Customer Register vs Login Tabs
+      document.getElementById('tabCustomerRegisterBtn').addEventListener('click', () => switchCustomerAuthTab('register'));
+      document.getElementById('tabCustomerLoginBtn').addEventListener('click', () => switchCustomerAuthTab('login'));
+
+      // 1. Customer Registration Form Submit
+      document.getElementById('customerRegisterForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('regCustName').value.trim();
+        const mobile = document.getElementById('regCustMobile').value.replace(/\D/g, '').trim();
+        const address = document.getElementById('regCustAddress').value.trim();
+        const password = document.getElementById('regCustPassword').value.trim();
+
+        if (!name || mobile.length !== 10 || !address || password.length < 4) {
+          showToast('कृपया नाम, 10-अंकों का मोबाइल नंबर, पता और कम से कम 4-अंकों का पासवर्ड भरें।', true);
+          return;
+        }
+
+        const existingIndex = customers.findIndex((u) => u.mobile === mobile);
+        if (existingIndex !== -1) {
+          showToast('यह मोबाइल नंबर पहले से रजिस्टर्ड है! कृपया Login टैब में जाकर लॉगिन करें।', true);
+          switchCustomerAuthTab('login');
+          document.getElementById('loginCustMobile').value = mobile;
+          return;
+        }
+
+        customers.push({ name, mobile, address, password, createdAt: Date.now() });
+        saveToLocal();
+
+        e.target.reset();
+        switchCustomerAuthTab('login');
+        document.getElementById('loginCustMobile').value = mobile;
+        showToast('रजिस्ट्रेशन सफल! अब अपने मोबाइल नंबर और पासवर्ड से लॉगिन करें।');
+      });
+
+      // 2. Customer Login Form Submit (Strict: Must be registered first)
+      document.getElementById('customerLoginForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const mobile = document.getElementById('loginCustMobile').value.replace(/\D/g, '').trim();
+        const password = document.getElementById('loginCustPassword').value.trim();
+
+        const found = customers.find((u) => u.mobile === mobile);
+        if (!found) {
+          showToast('यह नंबर रजिस्टर्ड नहीं है! पहले "Register (नया अकाउंट)" पर जाकर अकाउंट बनाएं।', true);
+          switchCustomerAuthTab('register');
+          document.getElementById('regCustMobile').value = mobile;
+          return;
+        }
+
+        if (found.password !== password) {
+          showToast('गलत पासवर्ड! कृपया सही पासवर्ड दर्ज करें।', true);
+          return;
+        }
+
+        loggedInCustomer = found;
+        document.getElementById('custNameInput').value = found.name;
+        document.getElementById('custMobileInput').value = found.mobile;
+        document.getElementById('custAddressInput').value = found.address;
+        updateBookingConditionalFields();
+
+        e.target.reset();
+        renderCustomerDashboard();
+        showToast(`स्वागत है ${found.name}! अब आप सर्विस अपॉइंटमेंट बुक कर सकते हैं।`);
+      });
+
+      // Customer Logout
+      document.getElementById('customerLogoutBtn').addEventListener('click', () => {
+        loggedInCustomer = null;
+        document.getElementById('bookingConfirmationCard').classList.add('hidden');
+        renderCustomerDashboard();
+        showToast('Customer लॉगआउट हो गया।');
+      });
+
+      // Service Category Conditional Toggle (Solar -> Meter A/C | Non-Solar -> Invoice)
+      const serviceSelect = document.getElementById('serviceTypeInput');
+      serviceSelect.addEventListener('change', updateBookingConditionalFields);
+      updateBookingConditionalFields();
+
+      // GPS Location Detector
+      document.getElementById('detectGpsBtn').addEventListener('click', () => {
+        if (!navigator.geolocation) {
+          showToast('आपके ब्राउज़र में GPS उपलब्ध नहीं है।', true);
+          return;
+        }
+        showToast('GPS लोकेशन प्राप्त की जा रही है...');
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            const { latitude, longitude } = pos.coords;
+            const addrBox = document.getElementById('custAddressInput');
+            const mapLink = `https://maps.google.com/?q=${latitude.toFixed(5)},${longitude.toFixed(5)}`;
+            addrBox.value = addrBox.value ? `${addrBox.value} (GPS: ${mapLink})` : `GPS Location: ${mapLink}`;
+            showToast('GPS लोकेशन पते में जोड़ दी गई है ✓');
+          },
+          () => showToast('GPS लोकेशन की अनुमति नहीं मिली, कृपया पता टाइप करें।', true)
+        );
+      });
+
+      // Invoice File Upload Listener
+      document.getElementById('invoiceFileInput').addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) {
+          clearUploadedInvoice();
+          return;
+        }
+        const prevBox = document.getElementById('invoicePreviewContainer');
+        const imgPrev = document.getElementById('invoiceImagePreview');
+        const pdfBadge = document.getElementById('invoicePdfBadge');
+        const nameLbl = document.getElementById('invoiceFileNameLabel');
+        const metaLbl = document.getElementById('invoiceFileMetaLabel');
+
+        try {
+          if (file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')) {
+            if (file.size > 700 * 1024) {
+              showToast('PDF फ़ाइल 700KB से छोटी होनी चाहिए या इनवॉइस की फोटो अपलोड करें।', true);
+              clearUploadedInvoice();
+              return;
+            }
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+              uploadedInvoiceAttachment = { name: file.name, type: 'application/pdf', dataUrl: ev.target.result };
+              imgPrev.classList.add('hidden');
+              pdfBadge.classList.remove('hidden');
+              nameLbl.textContent = file.name;
+              metaLbl.textContent = `PDF Attached (${Math.round(file.size / 1024)} KB) ✓`;
+              prevBox.classList.remove('hidden');
+            };
+            reader.readAsDataURL(file);
+          } else if (file.type.startsWith('image/')) {
+            const compressed = await compressInvoiceImage(file);
+            uploadedInvoiceAttachment = compressed;
+            pdfBadge.classList.add('hidden');
+            imgPrev.src = compressed.dataUrl;
+            imgPrev.classList.remove('hidden');
+            nameLbl.textContent = compressed.name;
+            metaLbl.textContent = 'Invoice Photo Attached ✓';
+            prevBox.classList.remove('hidden');
+          } else {
+            showToast('कृपया केवल इनवॉइस की फोटो (JPG/PNG) या PDF अपलोड करें।', true);
+            clearUploadedInvoice();
+          }
+        } catch (err) {
+          showToast('फ़ाइल पढ़ने में त्रुटि हुई, कृपया दूसरी फ़ाइल चुनें।', true);
+          clearUploadedInvoice();
+        }
+      });
+
+      document.getElementById('removeInvoiceFileBtn').addEventListener('click', clearUploadedInvoice);
+
+      // Service Booking Form Submit
+      document.getElementById('serviceBookingForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('custNameInput').value.trim();
+        const mobile = document.getElementById('custMobileInput').value.replace(/\D/g, '').trim();
+        const address = document.getElementById('custAddressInput').value.trim();
+        const serviceType = document.getElementById('serviceTypeInput').value;
+        const isSolar = isSolarServiceType(serviceType);
+        const meterAccountNumber = document.getElementById('meterAccountInput').value.trim();
+        const invoiceNumber = document.getElementById('invoiceNumberInput').value.trim();
+        const date = document.getElementById('serviceDateInput').value;
+        const timeSlot = document.getElementById('serviceTimeInput').value;
+        const notes = document.getElementById('issueNotesInput').value.trim();
+
+        if (!name || mobile.length !== 10 || !address || !date || !timeSlot) {
+          showToast('कृपया सभी अनिवार्य जानकारी और 10-अंकों का मोबाइल नंबर सही भरें।', true);
+          return;
+        }
+
+        if (isSolar && !meterAccountNumber) {
+          showToast('सोलर कंप्लेंट के लिए कृपया "मीटर खाता संख्या (Meter Account Number)" दर्ज करें।', true);
+          document.getElementById('meterAccountInput').focus();
+          return;
+        }
+
+        if (!isSolar && !invoiceNumber && !uploadedInvoiceAttachment) {
+          showToast('बैटरी / इन्वर्टर सर्विस के लिए कृपया "इनवॉइस नंबर" दर्ज करें या "इनवॉइस फोटो/PDF" अपलोड करें।', true);
+          document.getElementById('invoiceNumberInput').focus();
+          return;
+        }
+
+        const complaintId = generateComplaintId();
+        const { happyCode, unhappyCode } = generateDualCodes();
+
+        const newRecord = {
+          complaintId,
+          name,
+          mobile,
+          address,
+          serviceType,
+          meterAccountNumber: isSolar ? meterAccountNumber : '',
+          invoiceNumber: !isSolar ? invoiceNumber : '',
+          invoiceFileName: !isSolar && uploadedInvoiceAttachment ? uploadedInvoiceAttachment.name : '',
+          invoiceFileType: !isSolar && uploadedInvoiceAttachment ? uploadedInvoiceAttachment.type : '',
+          invoiceFileData: !isSolar && uploadedInvoiceAttachment ? uploadedInvoiceAttachment.dataUrl : '',
+          date,
+          timeSlot,
+          notes,
+          happyCode,
+          unhappyCode,
+          status: 'NEW_UNASSIGNED',
+          assignedTechId: '',
+          assignedTechName: '',
+          assignedTechPhone: '',
+          lastReturnedByTech: '',
+          createdAt: Date.now(),
+        };
+
+        complaints.unshift(newRecord);
+        saveToLocal();
+
+        if (db && currentUser) {
+          try {
+            await setDoc(doc(db, 'artifacts', appId, 'public', 'data', 'complaints', complaintId), newRecord);
+          } catch (err) {
+            console.warn('Cloud sync warning:', err);
+          }
+        }
+
+        document.getElementById('confComplaintId').textContent = complaintId;
+        document.getElementById('confHappyCode').textContent = happyCode;
+        document.getElementById('confUnhappyCode').textContent = unhappyCode;
+
+        const verificationLine = isSolar
+          ? `मीटर खाता संख्या (Meter A/C): ${meterAccountNumber}`
+          : `इनवॉइस विवरण: ${invoiceNumber ? 'No. ' + invoiceNumber : ''}${invoiceNumber && uploadedInvoiceAttachment ? ' + ' : ''}${uploadedInvoiceAttachment ? 'Attached (' + uploadedInvoiceAttachment.name + ')' : ''}`;
+
+        const slipSummary =
+          `Complaint ID: ${complaintId}\n` +
+          `Customer: ${name} (+91 ${mobile})\n` +
+          `Service: ${serviceType}\n` +
+          `${verificationLine}\n` +
+          `Appointment: ${date} | ${timeSlot}\n` +
+          `Location: ${address}\n` +
+          (notes ? `Issue: ${notes}\n` : '') +
+          `Happy Code (Solved): ${happyCode}\n` +
+          `Unhappy Code (Not Solved): ${unhappyCode}`;
+
+        document.getElementById('confSummaryText').textContent = slipSummary;
+        lastBookingCopyText = `CHOTU ENTERPRISES SOLAR DIVISION - Service Booking\n${slipSummary}`;
+
+        const helplineWaMsg =
+          `*CHOTU ENTERPRISES SOLAR DIVISION*\n` +
+          `*नई सर्विस बुकिंग / कंप्लेंट (NEW BOOKING)*\n` +
+          `----------------------------------\n` +
+          `*Complaint ID:* ${complaintId}\n` +
+          `*Customer Name:* ${name}\n` +
+          `*Mobile:* +91 ${mobile}\n` +
+          `*Service:* ${serviceType}\n` +
+          `*${isSolar ? 'मीटर खाता संख्या (Meter A/C)' : 'इनवॉइस विवरण (Invoice)'}:* ${isSolar ? meterAccountNumber : invoiceNumber || 'Invoice Attached'}\n` +
+          `*Date & Time:* ${date} (${timeSlot})\n` +
+          `*Location:* ${address}\n` +
+          (notes ? `*Problem:* ${notes}\n` : '') +
+          `----------------------------------\n` +
+          `कृपया Owner Panel से टेक्निशियन असाइन करें।`;
+
+        document.getElementById('whatsappHelplineBtn').href =
+          `https://wa.me/${HELPLINE_WA_NUMBER}?text=${encodeURIComponent(helplineWaMsg)}`;
+
+        const selfSmsMsg =
+          `CHOTU ENTERPRISES SOLAR: Booking ${complaintId} (${serviceType} | ${verificationLine}) confirmed for ${date}. ` +
+          `Happy Code: ${happyCode} | Unhappy Code: ${unhappyCode}. Helpline: 02269645867`;
+        document.getElementById('smsCustomerCodesBtn').href = buildSmsHref(mobile, selfSmsMsg);
+
+        const emailSubject = `New Service Booking ${complaintId} - ${name} (${serviceType})`;
+        document.getElementById('emailHelplineBtn').href =
+          `mailto:${HELPLINE_EMAIL}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(lastBookingCopyText)}`;
+
+        document.getElementById('meterAccountInput').value = '';
+        document.getElementById('invoiceNumberInput').value = '';
+        document.getElementById('issueNotesInput').value = '';
+        clearUploadedInvoice();
+        updateBookingConditionalFields();
+
+        const confCard = document.getElementById('bookingConfirmationCard');
+        confCard.classList.remove('hidden');
+        confCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        renderAll();
+        showToast(`बुकिंग सफल! ID: ${complaintId} — Happy Code: ${happyCode}`);
+      });
+
+      // Copy Booking Slip Button (iframe-safe fallback)
+      document.getElementById('copyBookingSlipBtn').addEventListener('click', () => {
+        if (!lastBookingCopyText) return;
+        const ta = document.createElement('textarea');
+        ta.value = lastBookingCopyText;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('बुकिंग स्लिप और दोनों कोड कॉपी हो गए हैं ✓');
+      });
+
+      // 3. Technician Login & Logout
+      document.getElementById('techLoginForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const tid = document.getElementById('techIdInput').value.trim().toUpperCase();
+        const pin = document.getElementById('techPinInput').value.trim();
+
+        const tech = technicians.find((t) => t.id === tid && t.pin === pin);
+        if (!tech) {
+          showToast('गलत Technician ID या PIN!', true);
+          return;
+        }
+        loggedInTech = tech;
+        e.target.reset();
+        renderTechnicianDashboard();
+        showToast(`स्वागत है ${tech.name} (${tech.id})`);
+      });
+
+      document.getElementById('techLogoutBtn').addEventListener('click', () => {
+        loggedInTech = null;
+        renderTechnicianDashboard();
+        showToast('Technician लॉगआउट हो गया।');
+      });
+
+      // 4. Owner Login, Logout & Add Technician
+      document.getElementById('ownerLoginForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const pin = document.getElementById('ownerPinInput').value.trim();
+        if (pin !== OWNER_MASTER_PIN) {
+          showToast('गलत Owner Master PIN!', true);
+          return;
+        }
+        isOwnerLoggedIn = true;
+        e.target.reset();
+        renderOwnerDashboard();
+        showToast('Owner Master Panel खुल गया है।');
+      });
+
+      document.getElementById('ownerLogoutBtn').addEventListener('click', () => {
+        isOwnerLoggedIn = false;
+        renderOwnerDashboard();
+        showToast('Owner लॉगआउट हो गया।');
+      });
+
+      document.getElementById('addTechForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('newTechName').value.trim();
+        const phone = document.getElementById('newTechPhone').value.replace(/\D/g, '').trim();
+        const id = document.getElementById('newTechId').value.trim().toUpperCase();
+        const pin = document.getElementById('newTechPin').value.trim();
+
+        if (!name || phone.length !== 10 || !id || !pin) {
+          showToast('कृपया नया टेक्निशियन जोड़ने के लिए सभी जानकारी सही भरें।', true);
+          return;
+        }
+        if (technicians.some((t) => t.id === id)) {
+          showToast('यह Technician ID पहले से मौजूद है।', true);
+          return;
+        }
+        technicians.push({ id, name, phone, pin });
+        saveToLocal();
+        e.target.reset();
+        renderOwnerDashboard();
+        showToast(`नया टेक्निशियन ${name} (${id}) जोड़ दिया गया ✓`);
+      });
+
+      // Owner Filter Tabs
+      document.querySelectorAll('.owner-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          ownerFilter = btn.getAttribute('data-owner-filter');
+          document.querySelectorAll('.owner-filter-btn').forEach((b) => {
+            if (b === btn) {
+              b.className = 'owner-filter-btn bg-[#0c4a6e] text-white font-bold text-xs px-3.5 py-2 rounded-xl cursor-pointer';
+            } else {
+              b.className = 'owner-filter-btn bg-white border border-slate-300 text-slate-700 font-bold text-xs px-3.5 py-2 rounded-xl cursor-pointer';
+            }
+          });
+          renderOwnerDashboard();
+        });
+      });
+
+      // Delegated Click Handlers for Assign/Transfer, Happy/Unhappy Code Verification & View Invoice Modal
+      document.addEventListener('click', async (e) => {
+        // View Invoice Modal
+        const viewBtn = e.target.closest('.view-invoice-btn');
+        if (viewBtn) {
+          openInvoiceViewerModal(viewBtn.getAttribute('data-view-invoice-id'));
+          return;
+        }
+
+        // Owner Assign / Transfer Technician
+        const assignBtn = e.target.closest('.owner-assign-btn');
+        if (assignBtn) {
+          const cid = assignBtn.getAttribute('data-cid');
+          const selectEl = document.getElementById(`assignSelect_${cid}`);
+          const chosenTechId = selectEl ? selectEl.value : '';
+          if (!chosenTechId) {
+            showToast('कृपया पहले ड्रॉपडाउन से टेक्निशियन चुनें।', true);
+            return;
+          }
+          const tech = technicians.find((t) => t.id === chosenTechId);
+          const comp = complaints.find((c) => c.complaintId === cid);
+          if (!tech || !comp) return;
+
+          comp.assignedTechId = tech.id;
+          comp.assignedTechName = tech.name;
+          comp.assignedTechPhone = tech.phone;
+          comp.status = 'ASSIGNED';
+          saveToLocal();
+
+          if (db && currentUser) {
+            try {
+              await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'complaints', cid), {
+                assignedTechId: tech.id,
+                assignedTechName: tech.name,
+                assignedTechPhone: tech.phone,
+                status: 'ASSIGNED',
+              });
+            } catch (err) {
+              console.warn('Cloud update warning:', err);
+            }
+          }
+
+          renderAll();
+          showToast(`कंप्लेंट ${cid} को ${tech.name} (${tech.id}) को ट्रांसफर कर दिया गया ✓`);
+          return;
+        }
+
+        // Technician Verify Happy Code or Unhappy Code
+        const codeBtn = e.target.closest('.tech-code-btn');
+        if (codeBtn) {
+          const action = codeBtn.getAttribute('data-action');
+          const cid = codeBtn.getAttribute('data-cid');
+          const comp = complaints.find((c) => c.complaintId === cid);
+          if (!comp) return;
+
+          if (action === 'verify-happy') {
+            const inp = document.getElementById(`happyInp_${cid}`);
+            const entered = inp ? inp.value.trim() : '';
+            if (entered !== comp.happyCode) {
+              showToast('गलत Happy Code! बिना सही कोड के कंप्लेंट बंद नहीं हो सकती।', true);
+              return;
+            }
+            comp.status = 'SOLVED';
+            comp.solvedAt = Date.now();
+            saveToLocal();
+
+            if (db && currentUser) {
+              try {
+                await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'complaints', cid), {
+                  status: 'SOLVED',
+                  solvedAt: comp.solvedAt,
+                });
+              } catch (err) {
+                console.warn('Cloud update warning:', err);
+              }
+            }
+
+            renderAll();
+            showToast(`बधाई हो! Happy Code सही है — कंप्लेंट ${cid} SOLVED हो गई ✓`);
+          } else if (action === 'verify-unhappy') {
+            const inp = document.getElementById(`unhappyInp_${cid}`);
+            const entered = inp ? inp.value.trim() : '';
+            if (entered !== comp.unhappyCode) {
+              showToast('गलत Unhappy Code! कृपया कस्टमर से सही Unhappy Code पूछें।', true);
+              return;
+            }
+            const prevTechLabel = `${comp.assignedTechName} (${comp.assignedTechId})`;
+            comp.status = 'UNHAPPY_RETURNED';
+            comp.lastReturnedByTech = prevTechLabel;
+            comp.assignedTechId = '';
+            comp.assignedTechName = '';
+            comp.assignedTechPhone = '';
+            saveToLocal();
+
+            if (db && currentUser) {
+              try {
+                await updateDoc(doc(db, 'artifacts', appId, 'public', 'data', 'complaints', cid), {
+                  status: 'UNHAPPY_RETURNED',
+                  lastReturnedByTech: prevTechLabel,
+                  assignedTechId: '',
+                  assignedTechName: '',
+                  assignedTechPhone: '',
+                });
+              } catch (err) {
+                console.warn('Cloud update warning:', err);
+              }
+            }
+
+            renderAll();
+            showToast(`Unhappy Code दर्ज हुआ — केस ${cid} दूसरे टेक्निशियन के लिए वापस Owner को भेज दिया गया।`);
+          }
+        }
+      });
+
+      // Invoice Modal Close
+      const invoiceModal = document.getElementById('invoiceViewerModal');
+      document.getElementById('closeInvoiceModalBtn').addEventListener('click', () => invoiceModal.classList.add('hidden'));
+      invoiceModal.addEventListener('click', (e) => {
+        if (e.target === invoiceModal) invoiceModal.classList.add('hidden');
+      });
+
+      renderAll();
+    });
+  </script>
+</body>
+</html>
+```
